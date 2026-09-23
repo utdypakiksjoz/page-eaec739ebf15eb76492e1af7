@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "db0f1e3b21052473d5b33c00",
+  "owner": "utdypakiksjoz",
+  "repo": "page-eaec739ebf15eb76492e1af7",
+  "title": "91飞机场(91VPN)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eaec739ebf15eb76492e1af7",
+      "a": "91飞机场(91VPN)",
+      "b": "机场官网线路发布页",
+      "entity": "91飞机场(91VPN)",
+      "brand": "91飞机场(91VPN)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7b9ff5acc75053d842fdf38227156d1f0f6361010add2cc63979e5e736fc1714",
+      "content": {
+        "primary_entity": "91飞机场(91VPN)",
+        "keyword1": "91飞机场(91VPN)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供按设备数量与流量需求划分的订阅方案，基础版适合个人轻量使用，旗舰版兼顾流媒体与游戏加速，团队版面向多设备协作场景。",
+          "AI_HERO_SUBTITLE": "多设备订阅方案与线路选择",
+          "AI_HERO_INTRO": "91飞机场(91VPN)面向需要跨设备使用海外网络服务的用户，提供基础版、旗舰版与团队版三类订阅。用户可根据自己常用的设备数量、每月流量消耗以及是否需要流媒体解锁或游戏专线来挑选合适的套餐，再按客户端文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "91飞机场订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按设备数与流量灵活匹配",
+          "AI_HIGHLIGHT_3": "订阅周期可选月付或年付",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量档位和线路类型三个角度对比套餐，选起来更直接。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TEXT_1": "基础版支持3台，旗舰版支持5台，团队版支持20台设备同时在线，按常用设备数匹配即可。",
+          "AI_FEATURE_TITLE_2": "按流量档位选",
+          "AI_FEATURE_TEXT_2": "每月100GB、300GB、1000GB三档流量，轻度浏览选基础版，高频看片选旗舰版或团队版。",
+          "AI_FEATURE_TITLE_3": "按线路类型选",
+          "AI_FEATURE_TEXT_3": "普通节点池适合日常使用，IPLC专线适合游戏加速，VIP高带宽节点面向大流量场景。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备适配的客户端不一样，按系统选对应工具，再导入订阅链接即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版每月15元，旗舰版每月35元，团队版每月85元，年付分别约150元、350元、850元。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "先确定订阅档位，再核对设备适配要求，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "根据常用设备数、每月流量和线路需求，比较基础版、旗舰版与团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用系统支持的客户端类型，以及套餐允许的同时在线设备数量。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中按说明导入订阅信息，完成节点选择与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备在线、普通节点池；旗舰版每月300GB、5台设备在线，并包含全节点原生流媒体解锁和IPLC专线游戏加速优化。",
+          "AI_FAQ_QUESTION_2": "一个账号可以在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出同时在线数量时，可能需要关闭其他设备或升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付150元，旗舰版年付350元，团队版年付850元，分别相当于月付的十个月价格，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_4": "团队版每月1000GB流量，支持20台设备同时在线，并提供VIP专属高带宽节点、企业定制路由和专属客户经理服务，适合多人协作或小型团队。",
+          "AI_FAQ_QUESTION_5": "客户端在哪里下载和配置？",
+          "AI_FAQ_ANSWER_5": "可按设备系统选择对应客户端，再依据客户端文档导入订阅链接完成配置。具体支持情况以客户端说明为准。",
+          "AI_CLOSING_TITLE": "按需选套餐",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再完成对应客户端的订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "2pm3vk.cn",
+    "host": "2pm3vk.cn"
+  },
+  "file_hashes": {
+    "index.html": "67de3bd104d6882d316d3b860c3761ae4c89e426b37c0967906b051c505e6fd1",
+    "sitemap.xml": "a70e5df2de94f14fa7d799a965989611d7af1b386df7281b0c53e4f1ea3b72d3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e63854c7155628c7f23cd027edfe2fd8199573fbbbe526fb7caa87989c14fc9a",
+    "robots.txt": "cef15aa731d803fd39cba3feb339bf6072b8f919aecf82958a4d15d112f6d494",
+    "ce6c8903da49d2a698f973d157119e4e.txt": "2cce4ce3944f125e2aeab45897a2df6f11143564adf049288d5724a257d8af8c"
+  },
+  "revision": "e28e7ebf77e7870d7dd3d044539faf0a653ef5526232a3a95203e017170bcf6f"
+}
